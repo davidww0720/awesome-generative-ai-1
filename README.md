@@ -366,6 +366,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Hailuo AI](https://hailuoai.video/) - AI-powered text-to-video generator.
 - [Google Flow](https://labs.google/fx/tools/flow) - An AI filmmaking tool from Google, powered by Veo.
 - [Seedance 2.0](https://seed.bytedance.com/en/seedance2_0) - An image-to-video and text-to-video model developed by Niobotics ByteDance.
+- [Seedance 2.0 Cloud](https://seedance2.cloud/) - Hosted commercial access to ByteDance's Seedance 2.0 model — text-to-video, image-to-video, character lip-sync, 1080p output, free tier with no signup.
 - [MaxVideoAI](https://maxvideoai.com/examples) - A workspace for generating and comparing videos across multiple AI video models.
 
 ### Avatars
